@@ -1,0 +1,683 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Snehal Bhandare — Full Stack Developer</title>
+  <meta name="description"
+    content="Snehal Bhandare — Full Stack Developer specializing in React, Node.js, Java and Python.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,300;1,9..144,400;1,9..144,500;1,9..144,600;1,9..144,700&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+    rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <div class="noise-veil"></div>
+  <div class="grain"></div>
+  <div class="cursor-glow" id="cursorGlow"></div>
+
+  <header id="siteHeader">
+    <div class="logo">
+      <div class="logo-mark"><span>SB</span></div>
+      <div class="logo-text">
+        <span class="name">Snehal<span class="dot">.</span></span>
+        <span class="role">Full Stack Developer</span>
+      </div>
+    </div>
+    <nav>
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#journey">Journey</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#certifications">Certifications</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <a href="#contact" class="nav-cta">Let's Talk</a>
+    <button class="nav-toggle" id="navToggle" aria-label="Open menu"><svg class="icon-inline" viewBox="0 0 24 24"
+        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+        xmlns="http://www.w3.org/2000/svg">
+        <line x1="3" y1="12" x2="21" y2="12" />
+        <line x1="3" y1="6" x2="21" y2="6" />
+        <line x1="3" y1="18" x2="21" y2="18" />
+      </svg></button>
+  </header>
+
+  <div class="mobile-nav" id="mobileNav">
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#journey">Journey</a>
+    <a href="#projects">Projects</a>
+    <a href="#certifications">Certifications</a>
+    <a href="#contact">Contact</a>
+    <a href="#contact" class="nav-cta">Let's Talk</a>
+  </div>
+
+  <!-- ================= HERO ================= -->
+  <section class="hero" id="top">
+    <div class="hero-inner">
+      <div>
+        <div class="hero-eyebrow"><span class="pulse"></span> Full Stack Developer · Kolhapur, India</div>
+        <h1>Snehal Shahaji<br><span class="accent italic-serif">Bhandare</span></h1>
+        <div class="hero-role">
+          <span id="typeTarget"></span><span class="type-cursor"></span>
+        </div>
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-primary">View Work <svg class="icon-inline" viewBox="0 0 24 24" fill="none"
+              stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+              xmlns="http://www.w3.org/2000/svg">
+              <line x1="5" y1="12" x2="19" y2="12" />
+              <polyline points="12 5 19 12 12 19" />
+            </svg></a>
+          <a href="#" class="btn btn-ghost" id="resumeBtn">Download Resume <svg class="icon-inline" viewBox="0 0 24 24"
+              fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+              xmlns="http://www.w3.org/2000/svg">
+              <line x1="12" y1="5" x2="12" y2="19" />
+              <polyline points="19 12 12 19 5 12" />
+            </svg></a>
+        </div>
+      </div>
+
+      <div class="portrait-stage">
+        <div class="portrait-orbit"></div>
+        <div class="portrait-orbit rev"></div>
+        <div class="portrait-card" id="portraitCard">
+          <img src="assets/images/hero.jpg" alt="Snehal Shahaji Bhandare">
+          <div class="portrait-sheen"></div>
+          <div class="portrait-frame-line"></div>
+          <div class="portrait-tag"><span class="pulse"></span> Available for hire</div>
+        </div>
+        <div class="portrait-badge">Full Stack<br>Dev</div>
+      </div>
+    </div>
+
+    <div class="hero-meta">
+      <a href="https://github.com/01-Snehal" target="_blank" rel="noopener" aria-label="GitHub"><svg class="icon-inline"
+          viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+          stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg">
+          <path
+            d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+        </svg></a>
+      <a href="https://www.linkedin.com/in/snehal-bhandare-157875245" target="_blank" rel="noopener"
+        aria-label="LinkedIn"><svg class="icon-inline" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+          stroke-width="2" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg">
+          <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
+          <rect x="2" y="9" width="4" height="12" />
+          <circle cx="4" cy="4" r="2" />
+        </svg></a>
+      <a href="mailto:snehalbhandare0117@gmail.com" aria-label="Email"><svg class="icon-inline" viewBox="0 0 24 24"
+          fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+          xmlns="http://www.w3.org/2000/svg">
+          <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+          <polyline points="22 6 12 13 2 6" />
+        </svg></a>
+    </div>
+
+    <div class="scroll-cue"><span class="line"></span> Scroll</div>
+  </section>
+
+  <!-- ================= ABOUT ================= -->
+  <section id="about">
+    <div class="eyebrow reveal">Profile</div>
+    <div class="about-grid">
+      <div class="about-quote reveal reveal-delay-1">
+        "I care about the seam where frontend meets backend — where the interface people touch has to agree, exactly,
+        with the system underneath."
+      </div>
+      <div class="about-body">
+        <p class="reveal reveal-delay-2">I'm a full stack developer with hands-on internship experience building and
+          testing production web applications using React.js, Node.js, Java, Python, and MySQL. Most of my work sits at
+          the join between frontend and backend — wiring up REST APIs, debugging across the stack, and shipping features
+          that hold up once real users touch them.</p>
+        <p class="reveal reveal-delay-3">I completed my B.Tech in Computer Science &amp; Engineering (AI &amp; ML) at
+          Kolhapur Institute of Technology, and I'm now looking for a full-time Full Stack Developer / Software
+          Developer role where I can keep building things that work end to end.</p>
+        <div class="about-stats reveal reveal-delay-4">
+          <div class="stat">
+            <div class="num">5+</div>
+            <div class="label">Live Apps Shipped</div>
+          </div>
+          <div class="stat">
+            <div class="num">4</div>
+            <div class="label">Major Projects</div>
+          </div>
+          <div class="stat">
+            <div class="num">6</div>
+            <div class="label">Certifications</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= SKILLS ================= -->
+  <section id="skills">
+    <div class="eyebrow reveal">Capabilities</div>
+    <h2 class="section-title reveal">A stack built for <span class="italic-serif"
+        style="color:var(--gold)">shipping</span></h2>
+    <p class="section-sub reveal reveal-delay-1">Comfortable across the full path from interface to database. Click any
+      skill to see what I actually learned under the hood — some link straight to my GitHub practice repos.</p>
+
+    <div class="skills-grid reveal reveal-delay-2">
+      <div class="skill-card">
+        <div class="icon"><svg class="icon-inline" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+            stroke-width="2" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg">
+            <polyline points="16 18 22 12 16 6" />
+            <polyline points="8 6 2 12 8 18" />
+          </svg></div>
+        <h3>Languages</h3>
+        <div class="chip-row">
+          <span class="chip clickable" data-skill="c">C</span><span class="chip clickable" data-skill="corejava">Core
+            Java</span><span class="chip clickable" data-skill="python">Python</span>
+        </div>
+      </div>
+      <div class="skill-card">
+        <div class="icon"><svg class="icon-inline" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+            stroke-width="2" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="12" cy="12" r="10" />
+            <line x1="2" y1="12" x2="22" y2="12" />
+            <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" />
+          </svg></div>
+        <h3>Web</h3>
+        <div class="chip-row">
+          <span class="chip clickable" data-skill="html">HTML5</span><span class="chip clickable"
+            data-skill="css">CSS3</span><span class="chip clickable" data-skill="js">JavaScript</span>
+          <span class="chip clickable" data-skill="bootstrap">Bootstrap</span><span class="chip clickable"
+            data-skill="react">React.js</span><span class="chip clickable" data-skill="node">Node.js</span>
+        </div>
+      </div>
+      <div class="skill-card">
+        <div class="icon"><svg class="icon-inline" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+            stroke-width="2" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg">
+            <ellipse cx="12" cy="5" rx="9" ry="3" />
+            <path d="M3 5v14c0 1.7 4 3 9 3s9-1.3 9-3V5" />
+            <path d="M3 12c0 1.7 4 3 9 3s9-1.3 9-3" />
+          </svg></div>
+        <h3>Database</h3>
+        <div class="chip-row">
+          <span class="chip clickable" data-skill="mysql">MySQL</span><span class="chip clickable"
+            data-skill="mongodb">MongoDB</span>
+        </div>
+      </div>
+      <div class="skill-card">
+        <div class="icon"><svg class="icon-inline" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+            stroke-width="2" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg">
+            <path
+              d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z" />
+          </svg></div>
+        <h3>Tools &amp; Documentation</h3>
+        <div class="chip-row">
+          <span class="chip">VS Code</span><span class="chip">Code::Blocks</span><span class="chip">Jupyter
+            Notebook</span>
+          <span class="chip">Git</span><span class="chip">GitHub</span><span class="chip">Notepad++</span>
+          <span class="chip">MS Word</span><span class="chip">PowerPoint</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= PERSONAL / SOFT SKILLS ================= -->
+  <section id="strengths">
+    <div class="eyebrow reveal">Beyond the Code</div>
+    <h2 class="section-title reveal">How I <span class="italic-serif" style="color:var(--gold)">work</span></h2>
+    <p class="section-sub reveal reveal-delay-1">Technical skills get the job done — these are the habits that make the
+      work actually land.</p>
+
+    <div class="strengths-grid reveal reveal-delay-2">
+      <div class="strength-card">
+        <div class="strength-icon"><svg class="icon-inline" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+            stroke-width="2" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg">
+            <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z" />
+            <circle cx="12" cy="12" r="3" />
+          </svg></div>
+        <h4>Attention to Detail</h4>
+        <p>I catch the small things — a misaligned edge, an off-by-one bug, a broken edge case — before they become
+          someone else's problem.</p>
+      </div>
+      <div class="strength-card">
+        <div class="strength-icon"><svg class="icon-inline" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+            stroke-width="2" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg">
+            <path
+              d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
+          </svg></div>
+        <h4>Clear Communication</h4>
+        <p>Comfortable explaining technical decisions to both engineers and non-technical stakeholders — I'd rather
+          over-communicate than leave someone guessing.</p>
+      </div>
+      <div class="strength-card">
+        <div class="strength-icon"><svg class="icon-inline" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+            stroke-width="2" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="12" cy="12" r="5" />
+            <line x1="12" y1="1" x2="12" y2="3" />
+            <line x1="12" y1="21" x2="12" y2="23" />
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64" />
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78" />
+            <line x1="1" y1="12" x2="3" y2="12" />
+            <line x1="21" y1="12" x2="23" y2="12" />
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36" />
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22" />
+          </svg></div>
+        <h4>Positive Attitude</h4>
+        <p>I show up ready to learn, take feedback without ego, and keep a team's energy up even when a sprint gets
+          rough.</p>
+      </div>
+      <div class="strength-card">
+        <div class="strength-icon"><svg class="icon-inline" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+            stroke-width="2" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg">
+            <path d="M12 2v2" />
+            <path d="M12 20v2" />
+            <path d="M4.93 4.93l1.41 1.41" />
+            <path d="M17.66 17.66l1.41 1.41" />
+            <path d="M2 12h2" />
+            <path d="M20 12h2" />
+            <path d="M6.34 17.66l-1.41 1.41" />
+            <path d="M19.07 4.93l-1.41 1.41" />
+            <circle cx="12" cy="12" r="4" />
+          </svg></div>
+        <h4>Strong Willpower</h4>
+        <p>I've sat with stubborn bugs for hours rather than walk away from them — persistence is usually the actual
+          difference between stuck and shipped.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= JOURNEY (Experience + Education timeline) ================= -->
+  <section id="journey" class="journey">
+    <div class="eyebrow reveal">Experience &amp; Education</div>
+    <h2 class="section-title reveal">The <span class="italic-serif" style="color:var(--gold)">journey</span> so far</h2>
+    <p class="section-sub reveal reveal-delay-1">Internships and study, threaded together — each step built on the one
+      before it.</p>
+
+    <div class="thread-wrap" id="threadWrap">
+      <div class="thread-line"></div>
+      <div class="thread-fill" id="threadFill"></div>
+
+      <div class="t-item reveal">
+        <div class="t-node"><svg class="icon-inline" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+            stroke-width="2" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg">
+            <rect x="2" y="7" width="20" height="14" rx="2" />
+            <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16" />
+          </svg></div>
+        <div class="t-kicker">Feb 2026 – Aug 2026 · Completed</div>
+        <div class="t-title">Full Stack Developer Intern</div>
+        <div class="t-org">Urban Web.Host Pvt. Ltd. — Pune</div>
+        <ul class="t-desc">
+          <li>Developed and maintained 5+ live web applications using React.js, Node.js, and REST APIs.</li>
+          <li>Participated in client meetings, gathered requirements, and translated business needs into web solutions.
+          </li>
+          <li>Collaborated in Agile environments using Git/GitHub and deployment workflows.</li>
+          <li>Performed manual testing, debugging, and deployment of production applications.</li>
+        </ul>
+      </div>
+
+      <div class="t-item reveal">
+        <div class="t-node"><svg class="icon-inline" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+            stroke-width="2" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg">
+            <rect x="2" y="3" width="20" height="14" rx="2" />
+            <line x1="8" y1="21" x2="16" y2="21" />
+            <line x1="12" y1="17" x2="12" y2="21" />
+          </svg></div>
+        <div class="t-kicker">Aug 2025 – Jan 2026 · Completed</div>
+        <div class="t-title">Trainee Software Developer</div>
+        <div class="t-org">Amplifier Electronics — Karad</div>
+        <ul class="t-desc">
+          <li>Developed responsive web applications based on student and client requirements.</li>
+          <li>Implemented frontend-backend functionality with CRUD operations and database integration.</li>
+          <li>Debugged application issues and shipped functional improvements.</li>
+        </ul>
+      </div>
+
+      <div class="t-item reveal">
+        <div class="t-node"><svg class="icon-inline" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+            stroke-width="2" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg">
+            <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z" />
+            <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z" />
+          </svg></div>
+        <div class="t-kicker">Aug 2023 – June 2026 · Completed · CGPA 8.70/10</div>
+        <div class="t-title">B.Tech, Computer Science &amp; Engineering (AI &amp; ML)</div>
+        <div class="t-org">Kolhapur Institute of Technology, College of Engineering — Kolhapur</div>
+      </div>
+
+      <div class="t-item reveal">
+        <div class="t-node"><svg class="icon-inline" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+            stroke-width="2" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg">
+            <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z" />
+            <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z" />
+          </svg></div>
+        <div class="t-kicker">Dec 2020 – July 2023 · Completed · 84.46%</div>
+        <div class="t-title">Diploma, Computer Science &amp; Engineering</div>
+        <div class="t-org">Government Residential Women's Polytechnic — Tasgaon</div>
+      </div>
+
+      <div class="t-item reveal">
+        <div class="t-node"><svg class="icon-inline" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+            stroke-width="2" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg">
+            <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z" />
+            <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z" />
+          </svg></div>
+        <div class="t-kicker">June 2019 – March 2020 · 89.20%</div>
+        <div class="t-title">SSC</div>
+        <div class="t-org">Maharashtra State Board — Kolhapur</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= PROJECTS ================= -->
+  <section id="projects">
+    <div class="eyebrow reveal">Selected Work</div>
+    <h2 class="section-title reveal">Projects worth a <span class="italic-serif" style="color:var(--gold)">closer
+        look</span></h2>
+    <p class="section-sub reveal reveal-delay-1">One live production platform, one capstone build, and two projects from
+      earlier training — plus 5+ other live client applications from my Full Stack Developer internship that I can walk
+      you through, but can't share publicly per company policy.</p>
+
+    <div class="projects-grid">
+      <div class="project-card reveal reveal-delay-1">
+        <div class="project-num">01 / Live Project</div>
+        <h3>DeskPanda</h3>
+        <div class="tag-row">
+          <span class="tag">React.js</span><span class="tag">Node.js</span><span class="tag">MongoDB</span><span
+            class="tag">JavaScript</span>
+        </div>
+        <p>A business management platform built during my Full Stack Developer internship at Urban Web.Host — one of 5+
+          live client applications I worked on. Contributed to frontend and backend development, UI testing, and
+          debugging in a collaborative team environment.</p>
+        <a href="https://deskpanda.io/" target="_blank" rel="noopener" class="project-link">Visit Live Site <svg
+            class="icon-inline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg">
+            <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+            <polyline points="15 3 21 3 21 9" />
+            <line x1="10" y1="14" x2="21" y2="3" />
+          </svg></a>
+      </div>
+
+      <div class="project-card reveal reveal-delay-2">
+        <div class="project-num">02 / Capstone Project</div>
+        <h3>E-Learning Platform</h3>
+        <div class="tag-row">
+          <span class="tag">HTML5</span><span class="tag">CSS3</span><span class="tag">JavaScript</span><span
+            class="tag">Spring Boot</span><span class="tag">MySQL</span>
+        </div>
+        <p>Built during my part-time Full Stack Web Development (React) training at Fork Infosystems — a role-based
+          platform serving students, instructors, and administrators, with secure course management and access control.
+        </p>
+        <a href="https://github.com/01-Snehal/E-Learning-Platform" target="_blank" rel="noopener"
+          class="project-link">View on GitHub <svg class="icon-inline" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+            xmlns="http://www.w3.org/2000/svg">
+            <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+            <polyline points="15 3 21 3 21 9" />
+            <line x1="10" y1="14" x2="21" y2="3" />
+          </svg></a>
+      </div>
+
+      <div class="project-card reveal reveal-delay-3">
+        <div class="project-num">03 / Industrial Training</div>
+        <h3>Cruise Management System</h3>
+        <div class="tag-row">
+          <span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span><span
+            class="tag">Bootstrap</span><span class="tag">PHP</span><span class="tag">MySQL</span>
+        </div>
+        <p>Built during a 1.5-month industrial training in web development with Python at Amplifier Electronics — a
+          cruise booking and administration web app covering bookings, schedules, and admin management.</p>
+        <a href="https://github.com/01-Snehal/Cruise-Management-Project" target="_blank" rel="noopener"
+          class="project-link">View on GitHub <svg class="icon-inline" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+            xmlns="http://www.w3.org/2000/svg">
+            <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+            <polyline points="15 3 21 3 21 9" />
+            <line x1="10" y1="14" x2="21" y2="3" />
+          </svg></a>
+      </div>
+
+      <div class="project-card reveal reveal-delay-4">
+        <div class="project-num">04 / Diploma Mega Project</div>
+        <h3>Smart Medicine Reminder System</h3>
+        <div class="tag-row">
+          <span class="tag">Raspberry Pi</span><span class="tag">IoT</span><span class="tag">Python</span><span
+            class="tag">Web App</span>
+        </div>
+        <p>An IoT-based reminder device paired with a web app: a caregiver sets each medicine's dosage time through the
+          app, and when that time arrives, a hardware buzzer sounds for two minutes as a physical reminder to take the
+          tablet.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CERTIFICATIONS ================= -->
+  <section id="certifications">
+    <div class="eyebrow reveal">Credentials</div>
+    <h2 class="section-title reveal">Certifications</h2>
+
+    <div class="cert-list reveal reveal-delay-1">
+      <div class="cert-row">
+        <div class="cert-badge"><svg class="icon-inline" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+            stroke-width="2" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="12" cy="8" r="7" />
+            <polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88" />
+          </svg></div>
+        <div class="cert-info">
+          <h4>Programming in Java <span
+              style="color:var(--gold); font-family:'JetBrains Mono',monospace; font-size:0.7rem; margin-left:8px;">ELITE
+              · 60%</span></h4>
+          <span>NPTEL (IIT Kharagpur) · Roll No. NPTEL25CS57S1156300066</span>
+        </div>
+        <div class="cert-year">Jan – Apr 2025</div>
+        <a class="cert-view-btn" data-cert="NPTEL" href="#"><svg class="icon-inline" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+            xmlns="http://www.w3.org/2000/svg">
+            <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z" />
+            <circle cx="12" cy="12" r="3" />
+          </svg> View</a>
+      </div>
+      <div class="cert-row">
+        <div class="cert-badge"><svg class="icon-inline" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+            stroke-width="2" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="12" cy="8" r="7" />
+            <polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88" />
+          </svg></div>
+        <div class="cert-info">
+          <h4>Full Stack Web Development with React</h4>
+          <span>Fork Infosystems, Karad</span>
+        </div>
+        <div class="cert-year">Sept 2025 – Feb 2026</div>
+        <a class="cert-view-btn" data-cert="FORK" href="#"><svg class="icon-inline" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+            xmlns="http://www.w3.org/2000/svg">
+            <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z" />
+            <circle cx="12" cy="12" r="3" />
+          </svg> View</a>
+      </div>
+      <div class="cert-row">
+        <div class="cert-badge"><svg class="icon-inline" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+            stroke-width="2" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="12" cy="8" r="7" />
+            <polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88" />
+          </svg></div>
+        <div class="cert-info">
+          <h4>Core Java Programming</h4>
+          <span>VJTech Academy · ID VJTECH-001873</span>
+        </div>
+        <div class="cert-year">6-Month Course</div>
+        <a class="cert-view-btn" data-cert="COREJAVA" href="#"><svg class="icon-inline" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+            xmlns="http://www.w3.org/2000/svg">
+            <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z" />
+            <circle cx="12" cy="12" r="3" />
+          </svg> View</a>
+      </div>
+      <div class="cert-row">
+        <div class="cert-badge"><svg class="icon-inline" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+            stroke-width="2" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="12" cy="8" r="7" />
+            <polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88" />
+          </svg></div>
+        <div class="cert-info">
+          <h4>C Language</h4>
+          <span>VJTech Academy · ID VJTECH-001405</span>
+        </div>
+        <div class="cert-year">6-Month Course</div>
+        <a class="cert-view-btn" data-cert="CLANG" href="#"><svg class="icon-inline" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+            xmlns="http://www.w3.org/2000/svg">
+            <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z" />
+            <circle cx="12" cy="12" r="3" />
+          </svg> View</a>
+      </div>
+      <div class="cert-row">
+        <div class="cert-badge"><svg class="icon-inline" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+            stroke-width="2" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="12" cy="8" r="7" />
+            <polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88" />
+          </svg></div>
+        <div class="cert-info">
+          <h4>C++ Language</h4>
+          <span>VJTech Academy · ID VJTECH-001847</span>
+        </div>
+        <div class="cert-year">6-Month Course</div>
+        <a class="cert-view-btn" data-cert="CPPLANG" href="#"><svg class="icon-inline" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+            xmlns="http://www.w3.org/2000/svg">
+            <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z" />
+            <circle cx="12" cy="12" r="3" />
+          </svg> View</a>
+      </div>
+      <div class="cert-row">
+        <div class="cert-badge"><svg class="icon-inline" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+            stroke-width="2" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="12" cy="8" r="7" />
+            <polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88" />
+          </svg></div>
+        <div class="cert-info">
+          <h4>Web Development and Python</h4>
+          <span>Amplifier Electronics Pvt. Ltd., Karad · Cert. No. AE2022/23/200822/B1/03</span>
+        </div>
+        <div class="cert-year">Jul – Aug 2022</div>
+        <a class="cert-view-btn" data-cert="AMPLIFIER" href="#"><svg class="icon-inline" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+            xmlns="http://www.w3.org/2000/svg">
+            <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z" />
+            <circle cx="12" cy="12" r="3" />
+          </svg> View</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CONTACT ================= -->
+  <section id="contact">
+    <div class="eyebrow reveal">Get In Touch</div>
+    <h2 class="section-title reveal">Let's build something <span class="italic-serif" style="color:var(--gold)">worth
+        shipping</span></h2>
+
+    <div class="contact-wrap">
+      <div class="contact-info reveal reveal-delay-1">
+        <p>Open to full-time Full Stack Developer and Software Developer roles. Send a message and I'll get back to you
+          directly — or reach out on email or LinkedIn.</p>
+        <div class="contact-line"><svg class="icon-inline" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+            stroke-width="2" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg">
+            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+            <polyline points="22 6 12 13 2 6" />
+          </svg><a href="mailto:snehalbhandare0117@gmail.com">snehalbhandare0117@gmail.com</a></div>
+        <div class="contact-line"><svg class="icon-inline" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+            stroke-width="2" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg">
+            <path
+              d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z" />
+          </svg><span>+91 7020284896</span></div>
+        <div class="contact-line"><svg class="icon-inline" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+            stroke-width="2" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg">
+            <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
+            <rect x="2" y="9" width="4" height="12" />
+            <circle cx="4" cy="4" r="2" />
+          </svg><a href="https://www.linkedin.com/in/snehal-bhandare-157875245" target="_blank"
+            rel="noopener">linkedin.com/in/snehal-bhandare</a></div>
+        <div class="contact-line"><svg class="icon-inline" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+            stroke-width="2" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg">
+            <path
+              d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+          </svg><a href="https://github.com/01-Snehal" target="_blank" rel="noopener">github.com/01-Snehal</a></div>
+      </div>
+
+      <form id="contactForm" class="reveal reveal-delay-2"
+        action="https://formsubmit.co/ajax/snehalbhandare0117@gmail.com" method="POST">
+        <div class="field">
+          <input type="text" id="cf-name" name="name" required placeholder=" ">
+          <label for="cf-name">Your name</label>
+        </div>
+        <div class="field">
+          <input type="email" id="cf-email" name="email" required placeholder=" ">
+          <label for="cf-email">Your email</label>
+        </div>
+        <div class="field">
+          <input type="tel" id="cf-phone" name="phone" placeholder=" ">
+          <label for="cf-phone">Your number (optional)</label>
+        </div>
+        <div class="field">
+          <textarea id="cf-message" name="message" required placeholder=" "></textarea>
+          <label for="cf-message">Message</label>
+        </div>
+        <input type="hidden" name="_subject" value="New message from your portfolio">
+        <input type="hidden" name="_template" value="table">
+        <input type="hidden" name="_captcha" value="false">
+        <div class="submit-row">
+          <button type="submit" class="btn btn-primary" id="cf-submit">Send Message <svg class="icon-inline"
+              viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+              stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg">
+              <line x1="22" y1="2" x2="11" y2="13" />
+              <polygon points="22 2 15 22 11 13 2 9 22 2" />
+            </svg></button>
+          <span class="form-status" id="cf-status"></span>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <footer>
+    <span class="fsig">Designed &amp; built for Snehal Bhandare — © 2026</span>
+    <a href="#top" class="back-top" aria-label="Back to top"><svg class="icon-inline" viewBox="0 0 24 24" fill="none"
+        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+        xmlns="http://www.w3.org/2000/svg">
+        <line x1="12" y1="19" x2="12" y2="5" />
+        <polyline points="5 12 12 5 19 12" />
+      </svg></a>
+  </footer>
+
+  <div class="cert-modal" id="certModal">
+    <div class="cert-modal-backdrop" id="certModalBackdrop"></div>
+    <div class="cert-modal-inner">
+      <button class="cert-modal-close" id="certModalClose" aria-label="Close"><svg class="icon-inline"
+          viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+          stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg">
+          <line x1="18" y1="6" x2="6" y2="18" />
+          <line x1="6" y1="6" x2="18" y2="18" />
+        </svg></button>
+      <div class="cert-modal-body" id="certModalBody"></div>
+    </div>
+  </div>
+
+  <div class="cert-modal" id="skillModal">
+    <div class="cert-modal-backdrop" id="skillModalBackdrop"></div>
+    <div class="cert-modal-inner" style="max-width:min(600px,92vw);">
+      <button class="cert-modal-close" id="skillModalClose" aria-label="Close"><svg class="icon-inline"
+          viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+          stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg">
+          <line x1="18" y1="6" x2="6" y2="18" />
+          <line x1="6" y1="6" x2="18" y2="18" />
+        </svg></button>
+      <div class="skill-modal-body" id="skillModalBody"></div>
+    </div>
+  </div>
+
+
+  <script src="js/script.js"></script>
+
+</body>
+
+</html>
